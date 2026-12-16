@@ -17,12 +17,12 @@
 
 <!-- Troque pelas tecnologias que você usa: https://simpleicons.org tem os nomes dos logos -->
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=f0abfc" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=d2a8ff" alt="React">
-  <img src="https://img.shields.io/badge/Material_UI-161b22?style=for-the-badge&logo=mui&logoColor=a371f7" alt="Material UI">
-  <img src="https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=f0abfc" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css&logoColor=d2a8ff" alt="CSS">
-  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=a371f7" alt="Git">
+  <img src="https://img.shields.io/badge/Typescript-161b22?style=for-the-badge&logo=typescript&logoColor=f0abfc" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Nodejs-161b22?style=for-the-badge&logo=nodedotjs&logoColor=f0abfc" alt="React">
+  <img src="https://img.shields.io/badge/Nestjs-161b22?style=for-the-badge&logo=nestjs&logoColor=f0abfc" alt="Material UI">
+  <img src="https://img.shields.io/badge/Nextjs-161b22?style=for-the-badge&logo=nextdotjs&logoColor=f0abfc" alt="HTML">
+  <img src="https://img.shields.io/badge/docker-161b22?style=for-the-badge&logo=docker&logoColor=f0abfc" alt="CSS">
+  <img src="https://img.shields.io/badge/kubernets-161b22?style=for-the-badge&logo=kubernetes&logoColor=f0abfc" alt="Git">
 </p>
 
 ## `02.` Em números
