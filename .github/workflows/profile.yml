@@ -1,0 +1,57 @@
+name: Atualizar perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia às 05:17 em Cuiabá (09:17 UTC)
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths: [scripts/**, .github/workflows/**]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Gerar SVGs e atualizar README
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          TIMEZONE: America/Cuiaba
+          MAX_COMMITS: 800
+        run: node scripts/generate.mjs
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet || git commit -m "chore: atualiza estatísticas do perfil"
+          git push
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#f0abfc&color_dots=#161b22,#2d1b4e,#553098,#8957e5,#d2a8ff
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
