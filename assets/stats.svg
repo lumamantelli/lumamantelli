@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="312" viewBox="0 0 850 312" role="img" aria-label="Estatísticas do GitHub">
+<style>
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ring{from{stroke-dashoffset:289.02652413026095}}
+.r{opacity:0;animation:rise .7s ease-out forwards}
+.b{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.4s cubic-bezier(.2,.8,.2,1) forwards}
+.ring{animation:ring 1.6s ease-out}
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+</style>
+<g class="r" style="animation-delay:0s"><rect x="0.5" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="18" y="50" font-size="32" font-weight="700" fill="#d2a8ff">1.790</text>
+<text x="18" y="78" font-size="13" fill="#8b949e">contribuições em 2026</text></g>
+<g class="r" style="animation-delay:0.1s"><rect x="215.75" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="233.25" y="50" font-size="32" font-weight="700" fill="#d2a8ff">39</text>
+<text x="233.25" y="78" font-size="13" fill="#8b949e">repositórios em que contribuí</text></g>
+<g class="r" style="animation-delay:0.2s"><rect x="431" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="448.5" y="50" font-size="32" font-weight="700" fill="#d2a8ff">342</text>
+<text x="448.5" y="78" font-size="13" fill="#8b949e">pull requests</text></g>
+<g class="r" style="animation-delay:0.30000000000000004s"><rect x="646.25" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="663.75" y="50" font-size="32" font-weight="700" fill="#d2a8ff">2</text>
+<text x="663.75" y="78" font-size="13" fill="#8b949e">estrelas recebidas</text></g>
+<g class="r" style="animation-delay:.4s"><rect x="0.5" y="112.5" width="418.5" height="198" rx="12" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(78 211) rotate(-90)"><circle r="46" fill="none" stroke="#21262d" stroke-width="9"/>
+<circle class="ring" r="46" fill="none" stroke="#a371f7" stroke-width="9" stroke-linecap="round" stroke-dasharray="289.02652413026095" stroke-dashoffset="227.09226895949075"/></g>
+<text x="78" y="219" text-anchor="middle" font-size="24" font-weight="700" fill="#e6edf3">3</text>
+<text x="150" y="180" font-size="16" font-weight="600" fill="#e6edf3">Dias seguidos codando</text>
+<text x="150" y="208" font-size="14" fill="#8b949e">Recorde: 14 dias</text>
+<text x="150" y="232" font-size="14" fill="#8b949e">Desde 14/12/2026</text></g>
+<g class="r" style="animation-delay:.5s"><rect x="431" y="112.5" width="418.5" height="198" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="450.5" y="148" font-size="15" font-weight="600" fill="#e6edf3">Quando eu programo: <tspan fill="#f0abfc">Dev da tarde</tspan></text>
+<text x="450.5" y="189" font-size="13" fill="#8b949e">Manhã</text>
+<rect x="548.5" y="180" width="238.5" height="9" rx="4.5" fill="#21262d"/>
+<rect class="b" style="animation-delay:0.6s" x="548.5" y="180" width="90.63" height="9" rx="4.5" fill="#a371f7"/>
+<text x="833" y="189" text-anchor="end" font-size="13" fill="#e6edf3">38%</text>
+<text x="450.5" y="219" font-size="13" fill="#8b949e">Tarde</text>
+<rect x="548.5" y="210" width="238.5" height="9" rx="4.5" fill="#21262d"/>
+<rect class="b" style="animation-delay:0.75s" x="548.5" y="210" width="126.405" height="9" rx="4.5" fill="#a371f7"/>
+<text x="833" y="219" text-anchor="end" font-size="13" fill="#e6edf3">53%</text>
+<text x="450.5" y="249" font-size="13" fill="#8b949e">Noite</text>
+<rect x="548.5" y="240" width="238.5" height="9" rx="4.5" fill="#21262d"/>
+<rect class="b" style="animation-delay:0.8999999999999999s" x="548.5" y="240" width="19.08" height="9" rx="4.5" fill="#a371f7"/>
+<text x="833" y="249" text-anchor="end" font-size="13" fill="#e6edf3">8%</text>
+<text x="450.5" y="279" font-size="13" fill="#8b949e">Madrugada</text>
+<rect x="548.5" y="270" width="238.5" height="9" rx="4.5" fill="#21262d"/>
+<rect class="b" style="animation-delay:1.0499999999999998s" x="548.5" y="270" width="4" height="9" rx="4.5" fill="#a371f7"/>
+<text x="833" y="279" text-anchor="end" font-size="13" fill="#e6edf3">0%</text></g>
+</svg>

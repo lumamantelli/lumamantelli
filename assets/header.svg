@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="300" viewBox="0 0 850 300" role="img" aria-label="Luma: Estudante de ADS, Dev front-end em formação, Apaixonada por React, Sempre aprendendo algo novo">
+<style>
+@keyframes wave{to{transform:translateX(-850px)}}
+@keyframes hop{0%,60%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-16px) rotate(-6deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blink{50%{opacity:0}}
+.l{transform-box:fill-box;transform-origin:center bottom;animation:hop 2.8s ease-in-out infinite}
+.w1{animation:wave 9s linear infinite}.w2{animation:wave 6s linear infinite reverse}
+.f1{animation:float 6s ease-in-out infinite}.f2{animation:float 8s ease-in-out infinite reverse}
+.sp{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.blink{animation:blink 1s step-end infinite}
+@keyframes t0{0%,0.00%{transform:scaleX(0);animation-timing-function:steps(16)}8.75%{transform:scaleX(1)}20.00%{transform:scaleX(1);animation-timing-function:steps(16)}24.25%,100%{transform:scaleX(0)}}
+@keyframes c0{0%,0.00%{transform:translateX(0);opacity:1;animation-timing-function:steps(16)}0.03%{opacity:1}8.75%{transform:translateX(192px)}20.00%{transform:translateX(192px);animation-timing-function:steps(16)}24.25%{transform:translateX(0);opacity:1}24.50%,100%{opacity:0}}
+.t0{animation:t0 16s infinite;transform-origin:329px 0}.c0{animation:c0 16s infinite}
+@keyframes t1{0%,25.00%{transform:scaleX(0);animation-timing-function:steps(25)}33.75%{transform:scaleX(1)}45.00%{transform:scaleX(1);animation-timing-function:steps(25)}49.25%,100%{transform:scaleX(0)}}
+@keyframes c1{0%,25.00%{transform:translateX(0);opacity:0;animation-timing-function:steps(25)}25.02%{opacity:1}33.75%{transform:translateX(300px)}45.00%{transform:translateX(300px);animation-timing-function:steps(25)}49.25%{transform:translateX(0);opacity:1}49.50%,100%{opacity:0}}
+.t1{animation:t1 16s infinite;transform-origin:275px 0}.c1{animation:c1 16s infinite}
+@keyframes t2{0%,50.00%{transform:scaleX(0);animation-timing-function:steps(20)}58.75%{transform:scaleX(1)}70.00%{transform:scaleX(1);animation-timing-function:steps(20)}74.25%,100%{transform:scaleX(0)}}
+@keyframes c2{0%,50.00%{transform:translateX(0);opacity:0;animation-timing-function:steps(20)}50.02%{opacity:1}58.75%{transform:translateX(240px)}70.00%{transform:translateX(240px);animation-timing-function:steps(20)}74.25%{transform:translateX(0);opacity:1}74.50%,100%{opacity:0}}
+.t2{animation:t2 16s infinite;transform-origin:305px 0}.c2{animation:c2 16s infinite}
+@keyframes t3{0%,75.00%{transform:scaleX(0);animation-timing-function:steps(27)}83.75%{transform:scaleX(1)}95.00%{transform:scaleX(1);animation-timing-function:steps(27)}99.25%,100%{transform:scaleX(0)}}
+@keyframes c3{0%,75.00%{transform:translateX(0);opacity:0;animation-timing-function:steps(27)}75.03%{opacity:1}83.75%{transform:translateX(324px)}95.00%{transform:translateX(324px);animation-timing-function:steps(27)}99.25%{transform:translateX(0);opacity:1}99.50%,100%{opacity:0}}
+.t3{animation:t3 16s infinite;transform-origin:263px 0}.c3{animation:c3 16s infinite}
+</style>
+<defs>
+<clipPath id="r"><rect width="850" height="300" rx="16"/></clipPath>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="-55" x2="265" y1="0" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#f0abfc"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#f0abfc"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;320 0" dur="3s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#r)">
+<rect width="850" height="300" fill="#1a0b2e"/>
+<circle class="f1" cx="160" cy="110" r="70" fill="#6e40c9" opacity=".45" filter="url(#blur)"/>
+<circle class="f2" cx="690" cy="110" r="90" fill="#c026d3" opacity=".3" filter="url(#blur)"/>
+<g class="sp" fill="none" stroke="#d2a8ff" stroke-width="1.5" opacity=".8"><circle cx="760" cy="70" r="30" stroke-dasharray="4 8"/><circle cx="760" cy="70" r="18"/></g>
+<path class="f1" d="M58 222l-12 12 12 12M82 222l12 12-12 12" fill="none" stroke="#a371f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="425" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#d2a8ff">&gt; Olá, mundo! Eu sou a</text>
+<text class="l" style="animation-delay:0.00s" x="300" y="170" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" fill="url(#g2)">L</text>
+<text class="l" style="animation-delay:0.15s" x="373" y="170" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" fill="url(#g2)">u</text>
+<text class="l" style="animation-delay:0.30s" x="463" y="170" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" fill="url(#g2)">m</text>
+<text class="l" style="animation-delay:0.45s" x="550" y="170" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" fill="url(#g2)">a</text>
+<clipPath id="cp0"><rect class="t0" x="329" y="200" width="192" height="30"/></clipPath>
+<text x="329" y="222" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#e6edf3" clip-path="url(#cp0)">Estudante de ADS</text>
+<g class="c0"><rect class="blink" x="331" y="203" width="10" height="24" fill="#f0abfc"/></g>
+<clipPath id="cp1"><rect class="t1" x="275" y="200" width="300" height="30"/></clipPath>
+<text x="275" y="222" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#e6edf3" clip-path="url(#cp1)">Dev front-end em formação</text>
+<g class="c1"><rect class="blink" x="277" y="203" width="10" height="24" fill="#f0abfc"/></g>
+<clipPath id="cp2"><rect class="t2" x="305" y="200" width="240" height="30"/></clipPath>
+<text x="305" y="222" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#e6edf3" clip-path="url(#cp2)">Apaixonada por React</text>
+<g class="c2"><rect class="blink" x="307" y="203" width="10" height="24" fill="#f0abfc"/></g>
+<clipPath id="cp3"><rect class="t3" x="263" y="200" width="324" height="30"/></clipPath>
+<text x="263" y="222" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#e6edf3" clip-path="url(#cp3)">Sempre aprendendo algo novo</text>
+<g class="c3"><rect class="blink" x="265" y="203" width="10" height="24" fill="#f0abfc"/></g>
+<g class="w1"><path d="M0 255 C106 285 212 225 318 255 S530 285 636 255 S848 225 954 255 S1166 285 1272 255 S1484 225 1700 255 V300 H0Z" fill="#6e40c9" opacity=".45"/></g>
+<g class="w2"><path d="M0 272 C106 250 212 295 318 272 S530 250 636 272 S848 295 954 272 S1166 250 1272 272 S1484 295 1700 272 V300 H0Z" fill="#0d1117"/></g>
+</g>
+</svg>
