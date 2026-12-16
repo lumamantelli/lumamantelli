@@ -32,14 +32,6 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </div>
 
-<br />
-
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lumamantelli&show_icons=true&theme=radical&hide_border=true&count_private=true" height="160" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lumamantelli&locale=en&layout=compact&card_width=320&langs_count=5&theme=radical&hide_border=true" height="160" alt="languages graph" />
-</div>
 
 <br />
 
