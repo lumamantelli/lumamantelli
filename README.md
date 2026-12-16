@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <!--NOW:START--><img src="https://img.shields.io/badge/codando_agora_em-...-6e40c9?style=flat-square&labelColor=1a0b2e" alt="Codando agora em ..."><!--NOW:END-->
+  <!--NOW:START--><img src="https://img.shields.io/badge/codando_agora_em-.PatoPad.-6e40c9?style=flat-square&labelColor=1a0b2e" alt="Codando agora em ..."><!--NOW:END-->
   <img src="https://img.shields.io/badge/estudando-Java-8957e5?style=flat-square&labelColor=1a0b2e" alt="Estudando">
   <img src="https://img.shields.io/badge/aberta_a-Novos Projetos-a371f7?style=flat-square&labelColor=1a0b2e" alt="Aberta a">
 </p>
