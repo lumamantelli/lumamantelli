@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <!--NOW:START--><img src="https://img.shields.io/badge/codando_agora_em-.PatoPad.-6e40c9?style=flat-square&labelColor=1a0b2e" alt="Codando agora em ..."><!--NOW:END-->
+  <!--NOW:START--><img src="https://img.shields.io/badge/codando_agora_em-...-6e40c9?style=flat-square&labelColor=1a0b2e" alt="Codando agora em ..."><!--NOW:END-->
   <img src="https://img.shields.io/badge/estudando-Java-8957e5?style=flat-square&labelColor=1a0b2e" alt="Estudando">
   <img src="https://img.shields.io/badge/aberta_a-Novos Projetos-a371f7?style=flat-square&labelColor=1a0b2e" alt="Aberta a">
 </p>
@@ -72,4 +72,4 @@
   <a href="PREENCHER_PORTFOLIO"><img src="https://img.shields.io/badge/Portfólio-161b22?style=for-the-badge&logo=googlechrome&logoColor=d2a8ff" alt="Portfólio"></a> -->
 </p>
 
-<p align="center"><sub>Atualizado automaticamente via GitHub Actions · última atualização: <!--UPDATED:START-->16/12/2026, 11:05<!--UPDATED:END--></sub></p>
+<p align="center"><sub>Atualizado automaticamente via GitHub Actions · última atualização: <!--UPDATED:START-->17/12/2026, 11:53<!--UPDATED:END--></sub></p>
