@@ -9,21 +9,21 @@
 text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
 </style>
 <g class="r" style="animation-delay:0s"><rect x="0.5" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="18" y="50" font-size="32" font-weight="700" fill="#d2a8ff">1.793</text>
+<text x="18" y="50" font-size="32" font-weight="700" fill="#d2a8ff">1.797</text>
 <text x="18" y="78" font-size="13" fill="#8b949e">contribuições em 2026</text></g>
 <g class="r" style="animation-delay:0.1s"><rect x="215.75" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
 <text x="233.25" y="50" font-size="32" font-weight="700" fill="#d2a8ff">39</text>
 <text x="233.25" y="78" font-size="13" fill="#8b949e">repositórios em que contribuí</text></g>
 <g class="r" style="animation-delay:0.2s"><rect x="431" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="448.5" y="50" font-size="32" font-weight="700" fill="#d2a8ff">342</text>
+<text x="448.5" y="50" font-size="32" font-weight="700" fill="#d2a8ff">343</text>
 <text x="448.5" y="78" font-size="13" fill="#8b949e">pull requests</text></g>
 <g class="r" style="animation-delay:0.30000000000000004s"><rect x="646.25" y="0.5" width="203.25" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
 <text x="663.75" y="50" font-size="32" font-weight="700" fill="#d2a8ff">2</text>
 <text x="663.75" y="78" font-size="13" fill="#8b949e">estrelas recebidas</text></g>
 <g class="r" style="animation-delay:.4s"><rect x="0.5" y="112.5" width="418.5" height="198" rx="12" fill="#161b22" stroke="#30363d"/>
 <g transform="translate(78 211) rotate(-90)"><circle r="46" fill="none" stroke="#21262d" stroke-width="9"/>
-<circle class="ring" r="46" fill="none" stroke="#a371f7" stroke-width="9" stroke-linecap="round" stroke-dasharray="289.02652413026095" stroke-dashoffset="227.09226895949075"/></g>
-<text x="78" y="219" text-anchor="middle" font-size="24" font-weight="700" fill="#e6edf3">3</text>
+<circle class="ring" r="46" fill="none" stroke="#a371f7" stroke-width="9" stroke-linecap="round" stroke-dasharray="289.02652413026095" stroke-dashoffset="185.8027655123106"/></g>
+<text x="78" y="219" text-anchor="middle" font-size="24" font-weight="700" fill="#e6edf3">5</text>
 <text x="150" y="180" font-size="16" font-weight="600" fill="#e6edf3">Dias seguidos codando</text>
 <text x="150" y="208" font-size="14" fill="#8b949e">Recorde: 14 dias</text>
 <text x="150" y="232" font-size="14" fill="#8b949e">Desde 14/12/2026</text></g>
